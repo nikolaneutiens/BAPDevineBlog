@@ -1,5 +1,5 @@
 ---
-title: "From One Prototype to Four Foot Boxes"
+title: "Building the Four Foot Boxes"
 description: After our first foot pad prototype worked, we built the other foot boxes. With foam, holders for the foot switches and foot plates in the colours of the four Boxlings.
 date: 2026-11-27T14:00:00Z
 author: ximen

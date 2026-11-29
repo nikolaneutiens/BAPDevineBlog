@@ -1,5 +1,5 @@
 ---
-title: "Designing the Idle State: Research and First Sketches"
+title: "Research and Sketches for the Idle Screen"
 description: What should Samen in Balans show when nobody is playing? Research on public displays told us what an idle screen has to do, and our first sketches explore how. The final design is still open.
 date: 2026-11-16T12:00:00Z
 author: nikola

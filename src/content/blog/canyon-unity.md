@@ -1,5 +1,5 @@
 ---
-title: "The Canyon in Unity: A Background That Moves, a Plank That Stays"
+title: "The Canyon Background in Unity"
 description: Bringing Ximen's canyon background into our Unity demo. The layers move slowly towards the camera, while the plank and the Boxlings stay in the same place on the screen.
 date: 2026-11-20T15:00:00Z
 author: lomme
@@ -9,7 +9,7 @@ tags: [Development]
 ai: I used AI (Claude) to help import the background into Unity.
 ---
 
-In [The Canyon: Building a Cardboard Background Step by Step](../canyon-background/), Ximen built a new background in Blender: a cardboard canyon with a big island in the middle. He rendered it as separate layers, so it can move in depth. His next step was putting those layers in Unity. That's what I did, in our Unity demo with the plank and the Boxlings.
+In [Building the Canyon Background](../canyon-background/), Ximen built a new background in Blender: a cardboard canyon with a big island in the middle. He rendered it as separate layers, so it can move in depth. His next step was putting those layers in Unity. That's what I did, in our Unity demo with the plank and the Boxlings.
 
 ## Layers at their own depth
 

@@ -1,5 +1,5 @@
 ---
-title: "Our Second Pitch: From Concept to a Playable Demo"
+title: "Our Second Pitch"
 description: Three weeks after our first pitch, we pitched Samen in Balans again. This time we could show real characters, the game flow, the idle screen, the story, a first playable demo and the physical setup.
 date: 2026-11-20
 author: ximen
@@ -41,7 +41,7 @@ Then we showed how the characters grew. First the pencil sketches, then the colo
 
 ![The four Boxlings as 3D cardboard models](./images/pitch-2/boxlings-wave.webp)
 
-Tipper, the big Boxling who carries the plank, is also modelled and rigged now. More about him in [Meet TIPPER](../tipper/).
+Tipper, the big Boxling who carries the plank, is also modelled and rigged now. More about him in [Making TIPPER](../tipper/).
 
 ![Tipper as a 3D cardboard model, with a big hat](./images/pitch-2/tipper.webp)
 
@@ -63,7 +63,7 @@ The children have to know why they are on that plank, so before the game starts 
 
 ![The story slide: a storyboard sketch and the comic book pictures on a table](./images/pitch-2/story.webp)
 
-For the second scene we want to break away from the 3D environment, because a different drawing style can grab the children's attention better. That scene is still being sketched. More in [Taking the Intro Cutscene Further](../cutscene/).
+For the second scene we want to break away from the 3D environment, because a different drawing style can grab the children's attention better. That scene is still being sketched. More in [Making the Intro Cutscene](../cutscene/).
 
 ![A sketch of the second story scene next to a 3D scene of the cardboard world](./images/pitch-2/story2.webp)
 

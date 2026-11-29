@@ -1,5 +1,5 @@
 ---
-title: "The Technical Side of the Foot Boxes: From Sketch to 3D"
+title: "Designing the Foot Boxes in 3D"
 description: How the wooden foot boxes of Samen in Balans work on the inside. From my own sketches to 3D drawings, technical drawings with every measurement, and a shopping list for all four stations.
 date: 2026-11-16T12:00:00Z
 author: lomme

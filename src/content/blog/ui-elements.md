@@ -1,5 +1,5 @@
 ---
-title: "UI Elements: From Pencil Sketch to Cardboard"
+title: "Designing the UI Elements"
 description: Working out the UI sketches digitally. A player card for every Boxling in their own colour, two styles for the countdown, and a first look at how it all sits on top of the game.
 date: 2026-11-18T12:00:00Z
 author: nikola

@@ -1,5 +1,5 @@
 ---
-title: "The Story of Tipper and the Boxlings"
+title: "The Storyboard"
 description: A storyboard in five acts that explains why the Tipper has to keep its balance, and how the players take over halfway through the story.
 date: 2026-10-30T15:00:00Z
 author: ximen

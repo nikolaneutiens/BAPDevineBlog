@@ -1,5 +1,5 @@
 ---
-title: "Taking the Intro Cutscene Further"
+title: "Making the Intro Cutscene"
 description: How we cut our storyboard down to a short intro cutscene that tells the children why the Tipper is on that rope, shown as photos on a table.
 date: 2026-11-12T12:00:00Z
 author: ximen

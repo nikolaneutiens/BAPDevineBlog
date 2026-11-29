@@ -1,5 +1,5 @@
 ---
-title: "The Setup: What Samen in Balans Needs to Run"
+title: "Our Technical Setup"
 description: Our client asked what the installation needs on the technical side. From a floor plan sketch to a 3D render, and the parts we chose, like a Mac mini, a beamer on the ceiling and Bluetooth speakers.
 date: 2026-11-13T15:00:00Z
 author: lomme

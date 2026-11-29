@@ -1,5 +1,5 @@
 ---
-title: "The Edge Animation: Almost Falling Off"
+title: "The Edge Animation"
 description: What happens when a Boxling walks too close to the edge of the plank. The idea, the sketch and how I animated RITS waving his arms to keep his balance.
 date: 2026-11-16
 author: ximen

@@ -1,5 +1,5 @@
 ---
-title: "RITS Comes Alive: A Run, Dust Clouds and a Watchful Idle"
+title: "Animating RITS"
 description: A running cycle with cardboard dust clouds and an idle where RITS keeps an eye on the sky, set up so both work in the game.
 date: 2026-11-02
 author: ximen

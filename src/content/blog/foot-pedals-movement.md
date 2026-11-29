@@ -1,5 +1,5 @@
 ---
-title: "Boxlings on Pedals: Moving With Your Feet"
+title: "Moving the Boxlings With Foot Pedals"
 description: From USB foot switches that all moved the same Boxlings, to every player walking their own Boxling. With two bugs on the way, and a first test with two people.
 date: 2026-11-12T15:00:00Z
 author: lomme
@@ -9,7 +9,7 @@ tags: [Development]
 ai: I used AI (Claude) to help fix the bugs.
 ---
 
-After the [Arduino buttons](../arduino-buttons/), it was time for what Samen in Balans is really about: moving a Boxling with your feet. We chose foot panels for the final game (you can read why in [Balancing With Your Feet: Why We Chose Foot Panels](../foot-panels/)). Before building those, I wanted to know how playing with your feet feels.
+After the [Arduino buttons](../arduino-buttons/), it was time for what Samen in Balans is really about: moving a Boxling with your feet. We chose foot panels for the final game (you can read why in [Why We Chose Foot Panels](../foot-panels/)). Before building those, I wanted to know how playing with your feet feels.
 
 ## Step 1: foot switches as a keyboard
 

@@ -1,5 +1,5 @@
 ---
-title: "Bringing the 2D UI to Life in Unity"
+title: "The 2D UI in Unity"
 description: Building the UI of the idle screen in Unity, one element at a time. A check mark above every Boxling that's ready, a player count, and a countdown that only runs while there are enough players.
 date: 2026-11-25T15:00:00Z
 author: lomme

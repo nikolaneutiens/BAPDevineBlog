@@ -1,5 +1,5 @@
 ---
-title: "Making It Rain: Falling Objects in Unity"
+title: "Falling Objects in Unity"
 description: How the duck, the box, the cone and the barrel started falling in Unity. First just falling, then spinning, and finally falling faster and more often the longer you play.
 date: 2026-11-12
 author: lomme
@@ -9,7 +9,7 @@ tags: [Development]
 ai: I used AI (ChatGPT) to understand the process.
 ---
 
-In Samen in Balans, things fall from the sky and land on the plank the Boxlings are balancing on. Ximen already made the four objects in Blender: a duck, a box, a traffic cone and a barrel (you can read about them in [Falling Objects: a Duck, a Box, a Cone and a Barrel](../falling-objects/)). Now it was my turn to make them actually fall in Unity. I did it in three steps, and recorded each one.
+In Samen in Balans, things fall from the sky and land on the plank the Boxlings are balancing on. Ximen already made the four objects in Blender: a duck, a box, a traffic cone and a barrel (you can read about them in [Designing the Falling Objects](../falling-objects/)). Now it was my turn to make them actually fall in Unity. I did it in three steps, and recorded each one.
 
 ## Step 1: something falls
 

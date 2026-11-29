@@ -1,5 +1,5 @@
 ---
-title: "Falling Objects: a Duck, a Box, a Cone and a Barrel"
+title: "Designing the Falling Objects"
 description: Four cardboard props that drop onto the plank in Samen in Balans, built to look like they come from the same world as the Boxlings.
 date: 2026-11-06
 author: ximen

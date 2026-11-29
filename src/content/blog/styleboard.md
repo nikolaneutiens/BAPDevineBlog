@@ -1,5 +1,5 @@
 ---
-title: "Setting the Style: Styleboard and Colour Palette"
+title: "Our Styleboard and Colour Palette"
 description: Before modelling anything, we collected references for a world made of used cardboard and chose one signature colour for every Boxling.
 date: 2026-10-30T12:00:00Z
 author: ximen

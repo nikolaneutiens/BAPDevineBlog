@@ -1,5 +1,5 @@
 ---
-title: "Our Concept Pitch: Samen in Balans"
+title: "Our Concept Pitch"
 description: The pitch where we first presented Samen in Balans to the other JEF student teams, with the video we later also sent to the client.
 date: 2026-10-30T09:00:00Z
 author: ximen

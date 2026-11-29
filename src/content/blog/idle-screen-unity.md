@@ -1,5 +1,5 @@
 ---
-title: "Waking Up the Boxlings: The Idle Screen in Unity"
+title: "The Idle Screen in Unity"
 description: Building our idle screen in Unity. Four Boxlings sleep in their boxes in the forest, and jump up as soon as a child stands on their foot box. On the way, I had to make the 3D Boxlings look like they belong in the Blender background.
 date: 2026-11-19T12:00:00Z
 author: lomme
@@ -9,7 +9,7 @@ tags: [Development]
 ai: I used AI (Claude) to help with the code and the lighting.
 ---
 
-In [Designing the Idle State](../idle-state/), Nikola explained what our idle screen has to do: show that the installation can be played, and invite children to step onto a foot box. In [The Idle Screen: A Forest Waiting for Players](../idle-screen/), Ximen made the forest, the background and the animations of a Boxling that sleeps, wakes up, waits and goes back to sleep. His next step was putting it all together in Unity. That's what I did, in a separate test project, just like the [plank](../balance-plank/) and the [edge animation](../edge-unity/).
+In [Designing the Idle State](../idle-state/), Nikola explained what our idle screen has to do: show that the installation can be played, and invite children to step onto a foot box. In [Building the Idle Screen](../idle-screen/), Ximen made the forest, the background and the animations of a Boxling that sleeps, wakes up, waits and goes back to sleep. His next step was putting it all together in Unity. That's what I did, in a separate test project, just like the [plank](../balance-plank/) and the [edge animation](../edge-unity/).
 
 ## Step 1: sleeping Boxlings
 

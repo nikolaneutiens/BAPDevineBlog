@@ -1,5 +1,5 @@
 ---
-title: "Objects on the Plank: Bringing the Falling Objects and the Balance Together"
+title: "Falling Objects on the Plank"
 description: The falling objects and the balancing plank were two separate Unity projects. First I made the objects look and fall better, then I put them together. On the way, objects glitched, flew through the Boxlings and tilted the plank before they even landed.
 date: 2026-11-24T15:00:00Z
 author: lomme
@@ -13,7 +13,7 @@ Until now, the [falling objects](../falling-objects-unity/) and the [balancing p
 
 ## Step 1: colour on the objects
 
-The four objects, the duck, the box, the cone and the barrel, were made in Blender by Ximen ([Falling Objects: a Duck, a Box, a Cone and a Barrel](../falling-objects/)). In Unity, they were plain light grey. Their cardboard look in Blender is built out of hundreds of nodes, and Unity can't read those.
+The four objects, the duck, the box, the cone and the barrel, were made in Blender by Ximen ([Designing the Falling Objects](../falling-objects/)). In Unity, they were plain light grey. Their cardboard look in Blender is built out of hundreds of nodes, and Unity can't read those.
 
 So the materials were **baked** in Blender: for every part of every object, the colour, the little dents in the cardboard and how shiny or matt it is were turned into normal images. Unity can use those images in its own materials. Now the objects have their cardboard texture, their colours, the crown prints, the stripes and the eyes, just like in Blender.
 

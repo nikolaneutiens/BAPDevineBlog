@@ -1,5 +1,5 @@
 ---
-title: "From Rope to Bridge: A Cardboard Path for TIPPER"
+title: "Building the Cardboard Bridge"
 description: TIPPER was supposed to walk on a rope, but a rope is hard to animate a giant on. So he got a small bridge of cardboard planks, tied together with real twisted rope.
 date: 2026-11-25T12:00:00Z
 author: ximen

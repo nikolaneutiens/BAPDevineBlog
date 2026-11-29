@@ -1,5 +1,5 @@
 ---
-title: "Designing the Boxlings: From First Sketch to Details"
+title: "Designing the Boxlings"
 description: How the four Boxlings took shape on paper, from a rough first sketch of who they are to their headgear, emblems and cardboard hands.
 date: 2026-10-30T18:00:00Z
 author: ximen
@@ -53,4 +53,4 @@ The last detail was the hands. We wanted them to look like they were built from 
 
 ## From sketch to 3D
 
-With these sketches we had everything we needed to start modelling. The first Boxling we built in 3D was RITS: you can read about it in [Making RITS: Boxling 1 of 4](../rits-boxling/). After that, SPRIET, KRABBEL and PUK followed in [Meet SPRIET, KRABBEL and PUK](../new-boxlings/).
+With these sketches we had everything we needed to start modelling. The first Boxling we built in 3D was RITS: you can read about it in [Making RITS](../rits-boxling/). After that, SPRIET, KRABBEL and PUK followed in [Meet SPRIET, KRABBEL and PUK](../new-boxlings/).

@@ -1,5 +1,5 @@
 ---
-title: "First Steps in Unity: From One Boxling to Four"
+title: "First Movement in Unity"
 description: How RITS took his first steps in Unity, walking left and right with his own run and idle animations, and how the other three Boxlings joined him.
 date: 2026-11-03
 author: lomme

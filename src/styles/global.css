@@ -758,3 +758,460 @@ article .shop-item img {
     text-align: left;
   }
 }
+
+/* User test results: one card per question, with the main number, a bar in percentages,
+   and what we learn and do next to each other. --q is the colour of the question number. */
+.test-facts {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.75rem;
+  margin-block: 1.5rem;
+}
+
+@media (max-width: 40rem) {
+  .test-facts {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.test-facts > div {
+  padding: 0.85rem 1rem;
+  border-top: 6px solid var(--c);
+  border-radius: 10px;
+  background: var(--surface);
+  box-shadow: var(--shadow);
+}
+
+.test-facts b {
+  display: block;
+  font-size: 1.35rem;
+  line-height: 1.1;
+}
+
+.test-facts span {
+  display: block;
+  margin-top: 0.25rem;
+  color: var(--muted);
+  font-size: 0.85rem;
+  line-height: 1.35;
+}
+
+.q-card {
+  margin-block: 1.5rem 2rem;
+  padding: 1.25rem 1.35rem 1.35rem;
+  border-radius: var(--radius);
+  background: var(--surface);
+  box-shadow: var(--shadow);
+}
+
+.q-card > header {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.q-num {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 2.2rem;
+  height: 2.2rem;
+  border-radius: 50%;
+  background: var(--q);
+  color: #fff;
+  font-weight: 800;
+}
+
+.q-card h3 {
+  margin: 0;
+  font-size: 1.3rem;
+}
+
+.q-result {
+  display: grid;
+  grid-template-columns: 8.5rem minmax(0, 1fr);
+  gap: 1.25rem;
+  align-items: center;
+  margin-top: 1.1rem;
+}
+
+.q-big b {
+  display: block;
+  font-size: 2.9rem;
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.03em;
+  font-variant-numeric: tabular-nums;
+}
+
+.q-big span {
+  display: block;
+  margin-top: 0.3rem;
+  color: var(--muted);
+  font-size: 0.85rem;
+  line-height: 1.3;
+}
+
+.q-big.good b { color: #3b7a33; }
+.q-big.warn b { color: #b9771c; }
+.q-big.bad b { color: #c2372b; }
+
+.q-bar {
+  display: flex;
+  height: 2.4rem;
+  overflow: hidden;
+  border-radius: 10px;
+  background: var(--hover);
+}
+
+.q-bar i {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 0;
+  overflow: hidden;
+  background: var(--c);
+  color: #1f1812;
+  font-size: 0.85rem;
+  font-style: normal;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.q-bar i + i {
+  border-left: 2px solid var(--surface);
+}
+
+article .q-legend {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(11rem, 1fr));
+  gap: 0.15rem 1.25rem;
+  margin: 0.6rem 0 0;
+  padding: 0;
+  list-style: none;
+  font-size: 0.88rem;
+}
+
+article .q-legend li {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  margin: 0;
+}
+
+.q-legend li::before {
+  content: '';
+  flex: none;
+  width: 0.7rem;
+  height: 0.7rem;
+  border-radius: 3px;
+  background: var(--c);
+}
+
+.q-legend span {
+  flex: 1;
+}
+
+.q-legend b,
+.q-legend em {
+  font-style: normal;
+  font-variant-numeric: tabular-nums;
+}
+
+.q-legend em {
+  width: 2.6rem;
+  color: var(--muted);
+  text-align: right;
+}
+
+.q-legend .zero {
+  opacity: 0.55;
+}
+
+/* Answer colours: green is the answer we hoped for. */
+.a-good { --c: #8fc486; }
+.a-mid { --c: #e9cf8f; }
+.a-bad { --c: #ec9a8f; }
+.a-multi { --c: #c9b597; }
+.a-none { --c: #ddd3c3; }
+
+.q-insight {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.85rem;
+  margin-top: 1.25rem;
+}
+
+.q-insight > div {
+  padding: 0.9rem 1rem;
+  border-radius: 10px;
+}
+
+.q-insight .learn {
+  background: var(--bg);
+}
+
+.q-insight .do {
+  border: 2px solid var(--q);
+}
+
+.q-insight h4 {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin: 0 0 0.4rem;
+  color: var(--muted);
+  font-size: 0.75rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.q-insight .do h4 {
+  color: var(--q);
+}
+
+.q-insight p {
+  margin: 0 0 0.6rem;
+  font-size: 0.95rem;
+  line-height: 1.55;
+}
+
+.q-insight p:last-child {
+  margin-bottom: 0;
+}
+
+article .q-insight ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+article .q-insight li {
+  position: relative;
+  margin: 0 0 0.45rem;
+  padding-left: 1.4rem;
+}
+
+article .q-insight li::before {
+  content: '→';
+  position: absolute;
+  left: 0;
+  color: var(--q);
+  font-weight: 800;
+}
+
+/* Character votes inside a question card. */
+.votes {
+  display: grid;
+  gap: 0.55rem;
+  margin-top: 1.1rem;
+}
+
+.votes .key {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.2rem 0.9rem;
+  margin-bottom: 0.25rem;
+  color: var(--muted);
+  font-size: 0.82rem;
+}
+
+.votes .key span::before {
+  content: '';
+  display: inline-block;
+  width: 0.7rem;
+  height: 0.7rem;
+  margin-right: 0.35rem;
+  border-radius: 3px;
+  vertical-align: -1px;
+  background: var(--c);
+}
+
+.vote {
+  display: grid;
+  grid-template-columns: 3.2rem 7.5rem minmax(0, 1fr) 4.6rem;
+  gap: 0.75rem;
+  align-items: center;
+}
+
+article .vote img {
+  width: 3.2rem;
+  height: 3.2rem;
+  margin: 0;
+  object-fit: cover;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: none;
+}
+
+.vote .name {
+  font-size: 0.92rem;
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.vote .name small {
+  display: block;
+  color: var(--muted);
+  font-size: 0.75rem;
+  font-weight: 400;
+}
+
+.vote .track {
+  display: flex;
+  height: 1.35rem;
+  overflow: hidden;
+  border-radius: 6px;
+  background: var(--hover);
+}
+
+.vote .track i {
+  display: block;
+  height: 100%;
+  background: var(--c);
+}
+
+.vote .n {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.vote .n b {
+  font-size: 1.05rem;
+}
+
+.vote .n span {
+  margin-left: 0.3rem;
+  color: var(--muted);
+  font-size: 0.8rem;
+}
+
+.vote.top .name {
+  color: var(--accent);
+}
+
+.v-boy { --c: #3b7a33; }
+.v-girl { --c: #d98a2b; }
+.v-unknown { --c: #b9a68a; }
+
+@media (prefers-color-scheme: dark) {
+  .q-big.good b { color: #8fcf85; }
+  .q-big.warn b { color: #e9b45c; }
+  .q-big.bad b { color: #e45a4b; }
+  .v-boy { --c: #8fcf85; }
+  .a-none { --c: #4a4036; }
+}
+
+@media (max-width: 38rem) {
+  .q-result,
+  .q-insight {
+    grid-template-columns: 1fr;
+  }
+
+  .q-result {
+    gap: 0.75rem;
+  }
+
+  .q-big {
+    display: flex;
+    align-items: baseline;
+    gap: 0.6rem;
+  }
+
+  .q-big b {
+    font-size: 2.4rem;
+  }
+
+  .vote {
+    grid-template-columns: 2.6rem minmax(0, 1fr) 4.2rem;
+  }
+
+  article .vote img {
+    width: 2.6rem;
+    height: 2.6rem;
+  }
+
+  .vote .track {
+    grid-column: 2 / 4;
+  }
+
+  .vote .n {
+    grid-row: 1;
+    grid-column: 3;
+  }
+}
+
+/* What we change after a user test: one group per blog tag, three cards each. */
+.change-group {
+  margin-block: 1.5rem 2rem;
+}
+
+article .change-group h3 {
+  margin: 0 0 0.85rem;
+}
+
+.change-group h3 span {
+  display: inline-block;
+  padding: 0.2rem 0.85rem;
+  border: 2px solid var(--tag-border);
+  border-radius: 999px;
+  background: var(--tag-color);
+  color: var(--tag-text);
+  font-size: 0.95rem;
+  letter-spacing: 0.02em;
+}
+
+.changes {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.9rem;
+}
+
+@media (min-width: 46rem) {
+  .changes {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.change {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  padding: 1rem 1.05rem 1.1rem;
+  border-top: 6px solid var(--tag-border);
+  border-radius: var(--radius);
+  background: var(--surface);
+  box-shadow: var(--shadow);
+}
+
+.change .kind {
+  align-self: flex-start;
+  padding: 0.1rem 0.6rem;
+  border-radius: 999px;
+  background: var(--tag-border);
+  color: #fff;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.change h4 {
+  margin: 0.15rem 0 0;
+  font-size: 1.08rem;
+  line-height: 1.2;
+}
+
+.change p {
+  margin: 0;
+  font-size: 0.92rem;
+  line-height: 1.5;
+}
+
+.change .why {
+  padding-bottom: 0.45rem;
+  border-bottom: 1px solid var(--border);
+  color: var(--muted);
+}

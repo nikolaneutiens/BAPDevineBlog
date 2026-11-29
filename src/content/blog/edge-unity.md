@@ -1,5 +1,5 @@
 ---
-title: "Stopping at the Edge: The Edge Animation in Unity"
+title: "The Edge Animation in Unity"
 description: The Boxlings used to walk straight off the end of the plank. Now they stop at the edge, turn towards it and wave their arms to keep their balance, with the edge animation Ximen made in Blender.
 date: 2026-11-17T12:00:00Z
 author: lomme
@@ -9,7 +9,7 @@ tags: [Development]
 ai: I used AI (Claude) to help with the code.
 ---
 
-In [The Edge Animation: Almost Falling Off](../edge-animation/), Ximen explained why a Boxling should never walk off the side of the plank, and how he animated a Boxling that leans over the edge and waves his arms to stay on. His next step was bringing that animation into Unity. That's what I did in the test project of the [balance plank](../balance-plank/).
+In [The Edge Animation](../edge-animation/), Ximen explained why a Boxling should never walk off the side of the plank, and how he animated a Boxling that leans over the edge and waves his arms to stay on. His next step was bringing that animation into Unity. That's what I did in the test project of the [balance plank](../balance-plank/).
 
 ## The problem: walking off the plank
 

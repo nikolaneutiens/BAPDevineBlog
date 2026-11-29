@@ -1,5 +1,5 @@
 ---
-title: "Why Unity and Not Three.js?"
+title: "Why We Chose Unity"
 description: Why we build Samen in Balans in Unity and not in a web engine like Three.js, and how Unity fits our Blender models, our physics and our pedals.
 date: 2026-11-13T12:00:00Z
 author: ximen
@@ -62,7 +62,7 @@ Our game is all about things falling and balancing: crates, cones and a rubber d
 
 ### 3. Our pedals just work
 
-The players control the game with pedals, connected through an Arduino. The Arduino acts like a keyboard, and Unity's Input System reads one *Move* action for every Boxling. So when we plugged in the Arduino, and later the foot switches, the Boxlings moved without extra code. You can read how in [Boxlings on Buttons](../arduino-buttons/) and [Boxlings on Pedals](../foot-pedals-movement/).
+The players control the game with pedals, connected through an Arduino. The Arduino acts like a keyboard, and Unity's Input System reads one *Move* action for every Boxling. So when we plugged in the Arduino, and later the foot switches, the Boxlings moved without extra code. You can read how in [A First Arduino Test With Buttons](../arduino-buttons/) and [Moving the Boxlings With Foot Pedals](../foot-pedals-movement/).
 
 ![Two team members with their feet on foot switches, watching the Boxlings move on the screen](./images/foot-pedals/cover.jpg)
 

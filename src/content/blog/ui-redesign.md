@@ -1,5 +1,5 @@
 ---
-title: "Redesigning the UI: Less on the Screen, More in the Game"
+title: "Redesigning the UI"
 description: Putting our UI elements on top of the real game in Unity showed what didn't work yet. A shorter call to action, a countdown that tells you how long to wait, and smaller player cards that only show up for the players who are really playing.
 date: 2026-11-23T12:00:00Z
 author: lomme
@@ -9,7 +9,7 @@ tags: [Design]
 ai: No AI was used for the UI designs.
 ---
 
-In [UI Elements: From Pencil Sketch to Cardboard](../ui-elements/), Nikola worked out our UI elements in the cardboard style: player cards, a player count, a check mark and a countdown. Now that the [idle screen](../idle-screen-unity/) and the [canyon](../canyon-unity/) run in Unity, we put those elements on top of real screenshots of the game. Some things worked straight away. Others took up too much room, or didn't tell the children enough. So we redesigned them, first for the idle screen and then for the game itself.
+In [Designing the UI Elements](../ui-elements/), Nikola worked out our UI elements in the cardboard style: player cards, a player count, a check mark and a countdown. Now that the [idle screen](../idle-screen-unity/) and the [canyon](../canyon-unity/) run in Unity, we put those elements on top of real screenshots of the game. Some things worked straight away. Others took up too much room, or didn't tell the children enough. So we redesigned them, first for the idle screen and then for the game itself.
 
 ## The idle screen: telling children what to do
 

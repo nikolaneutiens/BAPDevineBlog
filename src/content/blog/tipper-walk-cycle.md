@@ -1,5 +1,5 @@
 ---
-title: "TIPPER Learns to Walk: A Walk Cycle With a Plank"
+title: "TIPPER's Walk Cycle"
 description: How I animated TIPPER's walk cycle while he carries the plank above his head, how mirroring the keyframes turned one step into a clean, endless loop, and how he balances on one foot when the plank tips.
 date: 2026-11-24T14:00:00Z
 author: ximen

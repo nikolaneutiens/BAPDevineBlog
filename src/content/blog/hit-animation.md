@@ -1,5 +1,5 @@
 ---
-title: "The Hit Animation: Folding Up Like a Box"
+title: "The Hit Animation"
 description: What happens when a falling object lands on a Boxling. The sketch in seven steps, how I animated RITS folding into a box and popping back out, and the result.
 date: 2026-11-17
 author: ximen

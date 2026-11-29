@@ -1,5 +1,5 @@
 ---
-title: "The Canyon: Building a Cardboard Background Step by Step"
+title: "Building the Canyon Background"
 description: A new game background for Samen in Balans. How we built a cardboard canyon in Blender one step at a time, from a grey clay island to terraced cliffs, forests, clouds and light, and how it moves as parallax layers for Unity.
 date: 2026-11-20
 author: ximen

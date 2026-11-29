@@ -1,5 +1,5 @@
 ---
-title: "The New Foot Pedals: Soldering, Wiring and a First Test"
+title: "Wiring the New Foot Pedals"
 description: Our new foot switches arrived. Their cables were too thick for the Arduino, so I soldered them onto thinner wires, connected two pedals and made one Boxling walk left and right with my feet.
 date: 2026-11-18
 author: lomme

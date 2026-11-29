@@ -1,5 +1,5 @@
 ---
-title: "RITS Moves: Rigging and a First Wave"
+title: "Rigging RITS"
 description: Giving RITS a skeleton, making his blocks move like a robot, and fixing everything that broke the moment he started to wave.
 date: 2026-11-01
 author: ximen

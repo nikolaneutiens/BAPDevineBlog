@@ -1,5 +1,5 @@
 ---
-title: "On the Plank: Making the Boxlings Balance"
+title: "Building the Balancing Plank"
 description: Building the plank that tilts under the weight of the Boxlings. From two grey blocks to four Boxlings, with floating feet, a plank that kept bouncing back, a sharper picture and little dust clouds on the way.
 date: 2026-11-13
 author: lomme

@@ -1,5 +1,5 @@
 ---
-title: "Boxlings on Buttons: A First Arduino Test"
+title: "A First Arduino Test With Buttons"
 description: Two push buttons on an Arduino that make the Boxlings walk left and right in Unity. The first step from keyboard to our own controllers.
 date: 2026-11-09
 author: lomme

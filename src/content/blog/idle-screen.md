@@ -1,5 +1,5 @@
 ---
-title: "The Idle Screen: A Forest Waiting for Players"
+title: "Building the Idle Screen"
 description: Building the idle screen from Nikola's sketch. An empty cardboard forest, a background I made myself to replace the AI image, and the animations for a Boxling that isn't ready yet and one that is.
 date: 2026-11-18
 author: ximen

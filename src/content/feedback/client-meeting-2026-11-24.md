@@ -61,5 +61,5 @@ author: lomme
 ## Related
 
 - Our previous client meeting: [Hardware, the Room and Testing with Children — JEF](../client-meeting-2026-11-17/)
-- The test form: [A Questionnaire for Our User Tests](../../blog/user-test-form/)
-- The idle screen: [Waking Up the Boxlings: The Idle Screen in Unity](../../blog/idle-screen-unity/)
+- The test form: [Our User Test Questionnaire](../../blog/user-test-form/)
+- The idle screen: [The Idle Screen in Unity](../../blog/idle-screen-unity/)

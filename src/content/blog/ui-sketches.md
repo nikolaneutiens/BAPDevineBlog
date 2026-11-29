@@ -1,5 +1,5 @@
 ---
-title: "UI Sketches: Hearts, Pedals and a Big GO!"
+title: "First UI Sketches"
 description: The first sketches of the in-game UI. A player card for every Boxling with their lives and pedals, plus the countdown, the ready check and the game over screen.
 date: 2026-11-17
 author: ximen

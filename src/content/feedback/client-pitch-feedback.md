@@ -38,6 +38,6 @@ actions:
 
 ## Related
 
-- The pitch the client reacted to: [Our Concept Pitch: Samen in Balans](../../blog/concept-pitch/)
+- The pitch the client reacted to: [Our Concept Pitch](../../blog/concept-pitch/)
 - Our first meeting with the client, where we discussed these points: [Concept Validation — JEF](../client-concept-validation/)
 - The feedback from the other student teams on the same pitch: [Concept Pitch — JEF Student Teams](../peer-concept-pitch/)

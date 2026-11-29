@@ -1,5 +1,5 @@
 ---
-title: "Balancing With Your Feet: Why We Chose Foot Panels"
+title: "Why We Chose Foot Panels"
 description: Why the players control Samen in Balans by shifting their weight on foot panels, and how we got there from a brainstorm, a set of possible controllers and four sketches.
 date: 2026-10-30T10:00:00Z
 author: ximen

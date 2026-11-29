@@ -55,6 +55,6 @@ actions:
 
 ## Related
 
-- Our first test with an Arduino: [Boxlings on Buttons: A First Arduino Test](../../blog/arduino-buttons/)
-- Moving the Boxlings with the pedals: [Boxlings on Pedals: Moving With Your Feet](../../blog/foot-pedals-movement/)
-- Why we chose foot panels in the first place: [Balancing With Your Feet: Why We Chose Foot Panels](../../blog/foot-panels/)
+- Our first test with an Arduino: [A First Arduino Test With Buttons](../../blog/arduino-buttons/)
+- Moving the Boxlings with the pedals: [Moving the Boxlings With Foot Pedals](../../blog/foot-pedals-movement/)
+- Why we chose foot panels in the first place: [Why We Chose Foot Panels](../../blog/foot-panels/)

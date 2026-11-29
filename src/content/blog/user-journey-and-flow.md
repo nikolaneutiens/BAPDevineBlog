@@ -1,5 +1,5 @@
 ---
-title: "Mapping the Experience: Goaled User Journey Map and User Flow"
+title: "User Journey Map and User Flow"
 description: How we mapped the ideal experience of a child at Samen in Balans, from curious first look to stepping off the platform, and the user flow that makes it work.
 date: 2026-10-30T14:00:00Z
 author: nikola

@@ -1,5 +1,5 @@
 ---
-title: "Designing the Samen in Balans Logo"
+title: "Designing the Logo"
 description: From pencil sketches of four Boxling silhouettes to a boxy wordmark with headgear, duct tape and a hidden giant. The iterations behind our logo.
 date: 2026-11-10
 author: nikola

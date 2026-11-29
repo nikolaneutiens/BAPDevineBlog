@@ -1,5 +1,5 @@
 ---
-title: "Meet TIPPER: Building and Rigging the Big Boxling"
+title: "Making TIPPER"
 description: From a scaled-up RITS to a charcoal explorer with a compass on his chest. The modelling, topology, colour and rigging steps behind TIPPER.
 date: 2026-11-06
 author: ximen

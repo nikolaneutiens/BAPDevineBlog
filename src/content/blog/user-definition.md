@@ -1,5 +1,5 @@
 ---
-title: "Who Are We Designing For? Defining Our Players"
+title: "Defining Our Target Group"
 description: Research into balance, motivation and fairness in children told us who Samen in Balans is for. From sticky notes to a target group and a persona called Noah.
 date: 2026-10-29T12:00:00Z
 author: nikola
