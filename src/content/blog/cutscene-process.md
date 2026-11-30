@@ -29,6 +29,8 @@ Every scene started as a pencil sketch. When the sketch worked, it got its colou
   <figure><img src="../../images/cutscene-process/scene-1.webp" alt="Scene 1 in colour: the cardboard castle on its floating island above the valley at sunrise" loading="lazy" /><figcaption>1. The island, colour</figcaption></figure>
   <figure><img src="../../images/cutscene-process/scene-2-sketch.webp" alt="Scene 2 as a pencil sketch: four sleeping box characters on a plank" loading="lazy" /><figcaption>2. Setting out, sketch</figcaption></figure>
   <figure><img src="../../images/cutscene-process/scene-2.webp" alt="Scene 2 in colour: the four Boxlings with their hats on the plank on Tipper's back" loading="lazy" /><figcaption>2. Setting out, colour</figcaption></figure>
+  <figure><img src="../../images/cutscene-process/scene-3-sketch.webp" alt="Scene 3 as a pencil sketch: the Boxlings and Tipper in the cardboard forest, one of them carrying a club full of supplies" loading="lazy" /><figcaption>3. The forest, sketch</figcaption></figure>
+  <figure><img src="../../images/cutscene-process/scene-3.webp" alt="Scene 3 in colour: KRABBEL, RITS, SPRIET and PUK collecting supplies in the cardboard forest, with Tipper behind them" loading="lazy" /><figcaption>3. The forest, colour</figcaption></figure>
   <figure><img src="../../images/cutscene-process/scene-4-sketch.webp" alt="Scene 4 as a pencil sketch: Tipper walks back over a rope with the Boxlings and supplies" loading="lazy" /><figcaption>4. The way back, sketch</figcaption></figure>
   <figure><img src="../../images/cutscene-process/scene-4.webp" alt="Scene 4 in colour: Tipper walks over the plank bridge with the Boxlings on the plank above his head" loading="lazy" /><figcaption>4. The way back, colour</figcaption></figure>
   <figure><img src="../../images/cutscene-process/scene-5-sketch.webp" alt="Scene 5 as a pencil sketch: glowing eyes between the trees on the edge of a cliff" loading="lazy" /><figcaption>5. The forest creatures, sketch</figcaption></figure>
@@ -37,9 +39,18 @@ Every scene started as a pencil sketch. When the sketch worked, it got its colou
   <figure><img src="../../images/cutscene-process/scene-6.webp" alt="Scene 6 in colour: Tipper wobbles on the bridge while a barrel and a traffic cone fly at him" loading="lazy" /><figcaption>6. Tipper wobbles, colour</figcaption></figure>
 </div>
 
-For scene 3, the Boxlings gathering supplies in the forest, there is only the colour version:
+### Timelapses
 
-<figure style="margin: 1.5rem 0;"><img src="../../images/cutscene-process/scene-3.webp" alt="Scene 3 in colour: KRABBEL, RITS, SPRIET and PUK collecting supplies in the cardboard forest, with Tipper behind them" loading="lazy" style="width: 100%; border-radius: 14px;" /></figure>
+Every drawing was recorded while it was made. In these timelapses you can see each scene grow from the first lines to the finished picture, in about 30 seconds each:
+
+<div class="scene-grid timelapse-grid">
+  <figure><video controls playsinline preload="none" poster="../../videos/scene-1-timelapse.jpg" style="width: 100%; border-radius: 10px; display: block;"><source src="../../videos/scene-1-timelapse.mp4" type="video/mp4" /></video><figcaption>1. The island</figcaption></figure>
+  <figure><video controls playsinline preload="none" poster="../../videos/scene-2-timelapse.jpg" style="width: 100%; border-radius: 10px; display: block;"><source src="../../videos/scene-2-timelapse.mp4" type="video/mp4" /></video><figcaption>2. Setting out</figcaption></figure>
+  <figure><video controls playsinline preload="none" poster="../../videos/scene-3-timelapse.jpg" style="width: 100%; border-radius: 10px; display: block;"><source src="../../videos/scene-3-timelapse.mp4" type="video/mp4" /></video><figcaption>3. The forest</figcaption></figure>
+  <figure><video controls playsinline preload="none" poster="../../videos/scene-4-timelapse.jpg" style="width: 100%; border-radius: 10px; display: block;"><source src="../../videos/scene-4-timelapse.mp4" type="video/mp4" /></video><figcaption>4. The way back (the recording stops before the background got its colour)</figcaption></figure>
+  <figure><video controls playsinline preload="none" poster="../../videos/scene-5-timelapse.jpg" style="width: 100%; border-radius: 10px; display: block;"><source src="../../videos/scene-5-timelapse.mp4" type="video/mp4" /></video><figcaption>5. The forest creatures</figcaption></figure>
+  <figure><video controls playsinline preload="none" poster="../../videos/scene-6-timelapse.jpg" style="width: 100%; border-radius: 10px; display: block;"><source src="../../videos/scene-6-timelapse.mp4" type="video/mp4" /></video><figcaption>6. Tipper wobbles</figcaption></figure>
+</div>
 
 A few things changed between the sketches and the colour versions. The rope became the [cardboard bridge](../cardboard-bridge/) that Tipper walks on in the game, and in the last scene the barrel and the traffic cone from our [falling objects](../falling-objects/) fly at him. That way the cutscene shows the same world, and the same danger, as the game that comes right after it.
 

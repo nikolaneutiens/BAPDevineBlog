@@ -1265,3 +1265,13 @@ article .vo-scene > img {
     grid-template-columns: minmax(0, 1fr);
   }
 }
+
+.timelapse-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+@media (max-width: 600px) {
+  .timelapse-grid {
+    grid-template-columns: 1fr;
+  }
+}
