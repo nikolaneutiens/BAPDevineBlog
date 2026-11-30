@@ -6,7 +6,7 @@ author: ximen
 cover: ./images/cutscene-process/cover.webp
 coverAlt: The first drawing of the intro cutscene, the island of the Boxlings floating above the valley, taped in a cardboard frame on a cardboard table with pencils around it
 tags: [Design, Development]
-ai: The voice-over was generated with AI (ElevenLabs), and the test voice with the Mac's built-in voice. AI (Claude) helped build the table in Blender and write this post.
+ai: The voice-over was generated with AI (ElevenLabs), and the test voice with the Mac's built-in voice. AI (Claude) helped write this post.
 ---
 
 In [Making the Intro Cutscene](../cutscene/), we chose the scenes for our intro and the idea behind it: the story is told with photos that lie on a table, and the camera moves from one photo to the next. Lomme then put a [test version in Unity](../cutscene-unity/), with only two finished drawings. Now the whole cutscene is finished: six coloured drawings, a cardboard table in Blender, and a voice-over that tells the story.
