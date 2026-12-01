@@ -1,7 +1,7 @@
 ---
 title: "Lives and Hits on the Head"
 description: Every Boxling now has three lives. An object that lands on a Boxling's head costs a life and plays the hit animation. Getting the game to recognise a real hit on the head, and nothing else, took a few rounds.
-date: 2026-11-29T12:00:00Z
+date: 2026-11-30T12:00:00Z
 author: lomme
 cover: ./images/lives-head-hits/cover.jpg
 coverAlt: RITS alone on TIPPER's plank in the canyon, with two red diamonds left on his card, while SPRIET's card shows a grey skull
