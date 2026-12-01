@@ -1,10 +1,10 @@
 ---
 title: "How the Pedals Talk to Unity"
 description: What happens between a child pressing a foot pedal and a Boxling taking a step. The Arduino turns eight pedals into one short line of zeros and ones, and Unity turns that line into eight buttons that work just like keys on a keyboard.
-date: 2026-12-01T12:00:00Z
+date: 2026-11-18T18:00:00Z
 author: lomme
 cover: ./images/pedals-unity/cover.jpg
-coverAlt: A diagram of one line from the Arduino, 00100000, as eight coloured boxes in pairs for RITS, SPRIET, KRABBEL and PUK, with only pedal 3 pressed
+coverAlt: A diagram of one line from the Arduino, 00100000, as eight coloured boxes in pairs for KRABBEL, PUK, RITS and SPRIET, with only pedal 3 pressed
 tags: [Development]
 ai: I used AI (Claude) to help write the Arduino code and the pedal reader in Unity.
 ---
@@ -26,9 +26,9 @@ The Arduino checks all eight pins over and over, very fast. Two things make that
 - **It ignores bouncing.** When a switch closes, the metal bounces for a moment, and the signal flickers between pressed and not pressed. The Arduino only accepts a change when the signal stays the same for 15 milliseconds. Otherwise a Boxling could take a few tiny steps from one press.
 - **It sends a line of eight digits.** Every time a pedal changes, it sends a line with a 1 for every pressed pedal and a 0 for every other one. It also sends that same line every tenth of a second, even when nothing changes, so the game knows the Arduino is still there.
 
-<img src="../../images/pedals-unity/message.svg" alt="One line from the Arduino, 00100000, drawn as eight boxes: two red ones for RITS, two green ones for SPRIET, two blue ones for KRABBEL and two orange ones for PUK. Only pedal 3, SPRIET's left pedal, is a 1" width="1200" height="400" />
+<img src="../../images/pedals-unity/message.svg" alt="One line from the Arduino, 00100000, drawn as eight boxes: two blue ones for KRABBEL, two orange ones for PUK, two red ones for RITS and two green ones for SPRIET. Only pedal 3, PUK's left pedal, is a 1" width="1200" height="400" />
 
-The order of the digits is the order of the pedals in front of the screen, from left to right: RITS, SPRIET, KRABBEL and PUK, each with a left and a right pedal. So `00100000` means: only pedal 3 is pressed, and SPRIET walks to the left.
+The order of the digits is the order of the pins: pedal 1 and 2 belong to KRABBEL, 3 and 4 to PUK, 5 and 6 to RITS, and 7 and 8 to SPRIET, each with a left and a right pedal. So `00100000` means: only pedal 3 is pressed, and PUK walks to the left.
 
 ## Step 3: Unity reads the line
 
@@ -49,10 +49,10 @@ That has a big advantage. Every Boxling already had a "move left" and "move righ
 
 | Boxling | Pedals (left / right) | Keys (left / right) |
 |---|---|---|
-| RITS | 1 / 2 | G / H |
-| SPRIET | 3 / 4 | K / L |
-| KRABBEL | 5 / 6 | V / B |
-| PUK | 7 / 8 | S / D |
+| KRABBEL | 1 / 2 | ← / → |
+| PUK | 3 / 4 | S / D |
+| RITS | 5 / 6 | G / H |
+| SPRIET | 7 / 8 | K / L |
 
 The rest of the game doesn't know or care whether a step came from a pedal or a key. That's why we can test everything at a desk with the keyboard, and play the real game with our feet, without changing anything else.
 
@@ -63,7 +63,7 @@ The rest of the game doesn't know or care whether a step came from a pedal or a 
 
 ## What's next
 
-- Connect all eight pedals in the [four foot boxes](../foot-boxes/) and test them together.
+- Connect all eight pedals in the [foot boxes](../foot-box-build/) and test them together.
 - Make the cables long enough to reach the cabinet with the Mac mini.
 - Test how it feels when four children stand on the pedals at the same time.
 

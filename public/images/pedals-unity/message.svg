@@ -1,41 +1,41 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" font-family="system-ui,-apple-system,Segoe UI,sans-serif">
 <rect width="1200" height="400" rx="22" fill="#efe6d6"/>
 <text x="600.0" y="52" text-anchor="middle" font-size="26" font-weight="700" fill="#221b14">One line from the Arduino: <tspan font-family="ui-monospace,Menlo,monospace" fill="#c2372b">00100000</tspan></text>
-<rect x="82.0" y="100" width="110" height="110" rx="14" fill="#faf5ec" stroke="#D9534A" stroke-width="4"/>
-<text x="137.0" y="172" text-anchor="middle" font-size="52" font-weight="700" font-family="ui-monospace,Menlo,monospace" fill="#D9534A">0</text>
+<rect x="82.0" y="100" width="110" height="110" rx="14" fill="#faf5ec" stroke="#3B76C4" stroke-width="4"/>
+<text x="137.0" y="172" text-anchor="middle" font-size="52" font-weight="700" font-family="ui-monospace,Menlo,monospace" fill="#3B76C4">0</text>
 <text x="137.0" y="240" text-anchor="middle" font-size="16" fill="#6d604f">pedal 1</text>
 <text x="137.0" y="262" text-anchor="middle" font-size="16" font-weight="700" fill="#221b14">left</text>
-<rect x="204.0" y="100" width="110" height="110" rx="14" fill="#faf5ec" stroke="#D9534A" stroke-width="4"/>
-<text x="259.0" y="172" text-anchor="middle" font-size="52" font-weight="700" font-family="ui-monospace,Menlo,monospace" fill="#D9534A">0</text>
+<rect x="204.0" y="100" width="110" height="110" rx="14" fill="#faf5ec" stroke="#3B76C4" stroke-width="4"/>
+<text x="259.0" y="172" text-anchor="middle" font-size="52" font-weight="700" font-family="ui-monospace,Menlo,monospace" fill="#3B76C4">0</text>
 <text x="259.0" y="240" text-anchor="middle" font-size="16" fill="#6d604f">pedal 2</text>
 <text x="259.0" y="262" text-anchor="middle" font-size="16" font-weight="700" fill="#221b14">right</text>
-<text x="198.0" y="300" text-anchor="middle" font-size="20" font-weight="700" fill="#D9534A">RITS</text>
-<rect x="338.0" y="100" width="110" height="110" rx="14" fill="#6E9E4A" stroke="#6E9E4A" stroke-width="4"/>
+<text x="198.0" y="300" text-anchor="middle" font-size="20" font-weight="700" fill="#3B76C4">KRABBEL</text>
+<rect x="338.0" y="100" width="110" height="110" rx="14" fill="#E8A23A" stroke="#E8A23A" stroke-width="4"/>
 <text x="393.0" y="172" text-anchor="middle" font-size="52" font-weight="700" font-family="ui-monospace,Menlo,monospace" fill="#fff">1</text>
 <text x="393.0" y="240" text-anchor="middle" font-size="16" fill="#6d604f">pedal 3</text>
 <text x="393.0" y="262" text-anchor="middle" font-size="16" font-weight="700" fill="#221b14">left</text>
-<rect x="460.0" y="100" width="110" height="110" rx="14" fill="#faf5ec" stroke="#6E9E4A" stroke-width="4"/>
-<text x="515.0" y="172" text-anchor="middle" font-size="52" font-weight="700" font-family="ui-monospace,Menlo,monospace" fill="#6E9E4A">0</text>
+<rect x="460.0" y="100" width="110" height="110" rx="14" fill="#faf5ec" stroke="#E8A23A" stroke-width="4"/>
+<text x="515.0" y="172" text-anchor="middle" font-size="52" font-weight="700" font-family="ui-monospace,Menlo,monospace" fill="#E8A23A">0</text>
 <text x="515.0" y="240" text-anchor="middle" font-size="16" fill="#6d604f">pedal 4</text>
 <text x="515.0" y="262" text-anchor="middle" font-size="16" font-weight="700" fill="#221b14">right</text>
-<text x="454.0" y="300" text-anchor="middle" font-size="20" font-weight="700" fill="#6E9E4A">SPRIET</text>
-<rect x="594.0" y="100" width="110" height="110" rx="14" fill="#faf5ec" stroke="#3B76C4" stroke-width="4"/>
-<text x="649.0" y="172" text-anchor="middle" font-size="52" font-weight="700" font-family="ui-monospace,Menlo,monospace" fill="#3B76C4">0</text>
+<text x="454.0" y="300" text-anchor="middle" font-size="20" font-weight="700" fill="#E8A23A">PUK</text>
+<rect x="594.0" y="100" width="110" height="110" rx="14" fill="#faf5ec" stroke="#D9534A" stroke-width="4"/>
+<text x="649.0" y="172" text-anchor="middle" font-size="52" font-weight="700" font-family="ui-monospace,Menlo,monospace" fill="#D9534A">0</text>
 <text x="649.0" y="240" text-anchor="middle" font-size="16" fill="#6d604f">pedal 5</text>
 <text x="649.0" y="262" text-anchor="middle" font-size="16" font-weight="700" fill="#221b14">left</text>
-<rect x="716.0" y="100" width="110" height="110" rx="14" fill="#faf5ec" stroke="#3B76C4" stroke-width="4"/>
-<text x="771.0" y="172" text-anchor="middle" font-size="52" font-weight="700" font-family="ui-monospace,Menlo,monospace" fill="#3B76C4">0</text>
+<rect x="716.0" y="100" width="110" height="110" rx="14" fill="#faf5ec" stroke="#D9534A" stroke-width="4"/>
+<text x="771.0" y="172" text-anchor="middle" font-size="52" font-weight="700" font-family="ui-monospace,Menlo,monospace" fill="#D9534A">0</text>
 <text x="771.0" y="240" text-anchor="middle" font-size="16" fill="#6d604f">pedal 6</text>
 <text x="771.0" y="262" text-anchor="middle" font-size="16" font-weight="700" fill="#221b14">right</text>
-<text x="710.0" y="300" text-anchor="middle" font-size="20" font-weight="700" fill="#3B76C4">KRABBEL</text>
-<rect x="850.0" y="100" width="110" height="110" rx="14" fill="#faf5ec" stroke="#E8A23A" stroke-width="4"/>
-<text x="905.0" y="172" text-anchor="middle" font-size="52" font-weight="700" font-family="ui-monospace,Menlo,monospace" fill="#E8A23A">0</text>
+<text x="710.0" y="300" text-anchor="middle" font-size="20" font-weight="700" fill="#D9534A">RITS</text>
+<rect x="850.0" y="100" width="110" height="110" rx="14" fill="#faf5ec" stroke="#6E9E4A" stroke-width="4"/>
+<text x="905.0" y="172" text-anchor="middle" font-size="52" font-weight="700" font-family="ui-monospace,Menlo,monospace" fill="#6E9E4A">0</text>
 <text x="905.0" y="240" text-anchor="middle" font-size="16" fill="#6d604f">pedal 7</text>
 <text x="905.0" y="262" text-anchor="middle" font-size="16" font-weight="700" fill="#221b14">left</text>
-<rect x="972.0" y="100" width="110" height="110" rx="14" fill="#faf5ec" stroke="#E8A23A" stroke-width="4"/>
-<text x="1027.0" y="172" text-anchor="middle" font-size="52" font-weight="700" font-family="ui-monospace,Menlo,monospace" fill="#E8A23A">0</text>
+<rect x="972.0" y="100" width="110" height="110" rx="14" fill="#faf5ec" stroke="#6E9E4A" stroke-width="4"/>
+<text x="1027.0" y="172" text-anchor="middle" font-size="52" font-weight="700" font-family="ui-monospace,Menlo,monospace" fill="#6E9E4A">0</text>
 <text x="1027.0" y="240" text-anchor="middle" font-size="16" fill="#6d604f">pedal 8</text>
 <text x="1027.0" y="262" text-anchor="middle" font-size="16" font-weight="700" fill="#221b14">right</text>
-<text x="966.0" y="300" text-anchor="middle" font-size="20" font-weight="700" fill="#E8A23A">PUK</text>
-<text x="600.0" y="356" text-anchor="middle" font-size="18" fill="#221b14">1 = pressed, 0 = not pressed. Here only pedal 3 is pressed, so SPRIET walks to the left.</text>
+<text x="966.0" y="300" text-anchor="middle" font-size="20" font-weight="700" fill="#6E9E4A">SPRIET</text>
+<text x="600.0" y="356" text-anchor="middle" font-size="18" fill="#221b14">1 = pressed, 0 = not pressed. Here only pedal 3 is pressed, so PUK walks to the left.</text>
 </svg>
