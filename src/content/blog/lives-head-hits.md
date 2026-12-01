@@ -51,7 +51,14 @@ When a Boxling walked, his head leaned forward, and the object first touched the
 
 ## Out of lives
 
-When a Boxling loses his last life, his face on the card turns into a grey cardboard skull, the one Nikola drew in the [UI elements](../ui-elements/). The Boxling leaves the plank, and the others play on.
+At first, losing all your lives didn't do anything. In this video, PUK, KRABBEL and RITS have no diamonds left on their cards, but they're still walking around on the plank and the game just goes on.
+
+<video autoplay loop muted playsinline preload="metadata" poster="../../videos/lives-no-lives-bug-poster.jpg" style="width: 100%; border-radius: 14px; margin-block: 1.5rem;">
+  <source src="../../videos/lives-no-lives-bug.mp4" type="video/mp4" />
+  Your browser can't play this video.
+</video>
+
+Now, when a Boxling loses his last life, his face on the card turns into a grey cardboard skull, the one Nikola drew in the [UI elements](../ui-elements/). The Boxling leaves the plank, and the others play on.
 
 <video autoplay loop muted playsinline preload="metadata" poster="../../videos/lives-one-out-poster.jpg" style="width: 100%; border-radius: 14px; margin-block: 1.5rem;">
   <source src="../../videos/lives-one-out.mp4" type="video/mp4" />
