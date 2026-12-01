@@ -1,7 +1,7 @@
 ---
 title: "Three Minutes, a Progress Bar and Game Over"
 description: A round of Samen in Balans now lasts about three minutes and slowly gets harder. A progress bar shows how far TIPPER has walked, and when the plank tips over, a game over screen appears before the game goes back to the idle screen.
-date: 2026-11-30T15:00:00Z
+date: 2026-11-28T15:00:00Z
 author: lomme
 cover: ./images/game-end/cover.jpg
 coverAlt: The blurred canyon behind a big red GAME OVER with a cardboard skull, after TIPPER and the Boxlings fell off the bridge
