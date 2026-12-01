@@ -19,16 +19,16 @@ The player cards already had three diamonds in each Boxling's colour. When an ob
 - **The hit animation plays.** The Boxling folds into his box for a moment and comes back out.
 - **The object bounces off.** It bounces up a bit, with part of the speed it fell with, and away from the middle of the head, then lands on the plank and counts as weight again.
 
-<video autoplay loop muted playsinline preload="metadata" poster="../../videos/lives-hits-poster.jpg" style="width: 100%; border-radius: 14px; margin-block: 1.5rem;">
-  <source src="../../videos/lives-hits.mp4" type="video/mp4" />
+## Only the animation, not a new Boxling
+
+The hit animation was in a newer version of the Boxlings' Blender files. The first try brought in those whole Boxlings again. The lives already worked, but it also replaced their walk and idle animations: their steps looked wrong, and they kept standing on one leg.
+
+<video autoplay loop muted playsinline preload="metadata" poster="../../videos/lives-step-problem-poster.jpg" style="width: 100%; border-radius: 14px; margin-block: 1.5rem;">
+  <source src="../../videos/lives-step-problem.mp4" type="video/mp4" />
   Your browser can't play this video.
 </video>
 
-In this video, SPRIET and later KRABBEL get hit. Their cards in the bottom corners lose a diamond each time.
-
-## Only the animation, not a new Boxling
-
-The hit animation was in a newer version of the Boxlings' Blender files. The first try brought in those whole Boxlings again, and that also replaced their walk and idle animations: suddenly they stood on one leg all the time. So now only the hit animation itself is exported from Blender, as a small separate file per Boxling, and it plays on the Boxlings we already had. Their walking and standing still stay exactly as they were.
+So now only the hit animation itself is exported from Blender, as a small separate file per Boxling, and it plays on the Boxlings we already had. Their walking and standing still stay exactly as they were.
 
 ## What counts as a hit?
 
@@ -40,18 +40,34 @@ This was the hardest part. A hit on the head should only count when the object r
 
 **Too fast.** Later in the game, objects fall faster. A barrel could move more than the thickness of the head zone in one physics step, so it jumped right over it and was never seen. Now the game doesn't wait for the object to touch the zone: every step, it looks at the whole path the object fell during that step, so nothing can jump over the head.
 
-**Walking.** At first, a life was only lost when a Boxling stood still. When he walked, his head leans forward, and the object first touched the invisible body around the Boxling and bounced away before the head could count it. Now only the head decides: an object above the head falls through to the head, and the hit counts while walking too.
+**Walking.** At first, a life was only lost when a Boxling stood still. In this video, a barrel lands on the head of a Boxling who is walking, and his card keeps all three diamonds.
 
-## Out of lives
-
-When a Boxling loses his last life, his face on the card turns into a grey cardboard skull, the one Nikola drew in the [UI elements](../ui-elements/). The Boxling leaves the plank, and the others play on. When all players are out, the game is over.
-
-<video autoplay loop muted playsinline preload="metadata" poster="../../videos/lives-out-poster.jpg" style="width: 100%; border-radius: 14px; margin-block: 1.5rem;">
-  <source src="../../videos/lives-out.mp4" type="video/mp4" />
+<video autoplay loop muted playsinline preload="metadata" poster="../../videos/lives-no-hit-walking-poster.jpg" style="width: 100%; border-radius: 14px; margin-block: 1.5rem;">
+  <source src="../../videos/lives-no-hit-walking.mp4" type="video/mp4" />
   Your browser can't play this video.
 </video>
 
-Here, SPRIET loses his last life and his card shows the skull. RITS keeps balancing the plank alone.
+When a Boxling walked, his head leaned forward, and the object first touched the invisible body around the Boxling and bounced away before the head could count it. Now only the head decides: an object above the head falls through to the head, and the hit counts while walking too.
+
+## Out of lives
+
+When a Boxling loses his last life, his face on the card turns into a grey cardboard skull, the one Nikola drew in the [UI elements](../ui-elements/). The Boxling leaves the plank, and the others play on.
+
+<video autoplay loop muted playsinline preload="metadata" poster="../../videos/lives-one-out-poster.jpg" style="width: 100%; border-radius: 14px; margin-block: 1.5rem;">
+  <source src="../../videos/lives-one-out.mp4" type="video/mp4" />
+  Your browser can't play this video.
+</video>
+
+Here, SPRIET loses his lives one by one, until his card shows the skull. RITS, PUK and KRABBEL keep playing without him.
+
+When every player has lost all their lives, the game is over.
+
+<video autoplay loop muted playsinline preload="metadata" poster="../../videos/lives-all-out-poster.jpg" style="width: 100%; border-radius: 14px; margin-block: 1.5rem;">
+  <source src="../../videos/lives-all-out.mp4" type="video/mp4" />
+  Your browser can't play this video.
+</video>
+
+In this round, SPRIET is out first and RITS keeps balancing alone, until he loses his last life too. Then the game over screen appears.
 
 ## What's next
 
