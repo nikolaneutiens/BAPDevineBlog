@@ -42,7 +42,9 @@ These are the numbers in the model:
 
 Before, the cables went from box to box, and from the last box together to the cabinet. That keeps the floor tidy, but it also means the foot boxes are tied to each other. If one cable has a problem, you have to open several boxes to find it, and setting up or packing away takes longer.
 
-Now every foot box has its own cable that plugs into the front of the cabinet with an **M12 connector**. M12 plugs screw tight, so a child can't pull one out by tripping over a cable. They're also made to be plugged in and out many times, which we'll do every time the installation is set up.
+The biggest problem was the soldering. Right now, all our connections are soldered. A solder joint is strong as long as nothing moves, but our cables get pulled, bent and carried around all the time. Some of them have already come loose four times, and every time we had to take out the soldering iron and solder them again.
+
+Now every foot box has its own cable that plugs into the front of the cabinet with an **M12 connector**. M12 plugs screw tight, so a child can't pull one out by tripping over a cable. They're also made to be plugged in and out many times, which we'll do every time the installation is set up. That's the big advantage: we can unplug a cable and plug it back in within seconds, without a soldering iron.
 
 Every socket has the colour of its station: red, green, blue and orange, from left to right. When you set up, you just match the colour of the foot box to the colour on the cabinet.
 
@@ -92,17 +94,20 @@ The signal wires of each socket go to the screw shield on the Arduino. Screw ter
 | | Before | Now |
 |---|---|---|
 | **Cables** | One chain from box to box | One cable per foot box |
-| **Plugging in** | Loose wires | M12 plug with a screw ring |
+| **Connections** | Soldered, came loose 4 times | M12 plug with a screw ring |
+| **Unplugging** | Impossible without cutting or desoldering | Unscrew the ring and pull |
 | **Wrong way round** | Possible | Impossible: the plug only fits one way |
 | **Set up** | Thread cables through every box | Match the colour, plug in, screw tight |
-| **A broken cable** | Open several boxes to find it | Swap one cable, or switch to the spare wire |
+| **A broken cable** | Open several boxes and solder again | Swap one cable, or switch to the spare wire |
 | **Children tripping** | Wires can pull loose | The screw ring keeps the plug in |
 | **Interference** | Unshielded wires | Shielded cable |
 | **Dust and drinks** | Open contacts | Sealed plug (IP67) |
 
 - **Every box stands on its own.** A problem in one foot box doesn't affect the other three, and we can test each station separately.
 - **Nothing can go in wrong.** The plugs are A-coded: a small notch makes sure they only fit one way. Together with the colour per station, nobody can mix up the boxes or turn a plug around.
-- **It's made for being moved.** The installation gets set up and packed away again, so the cables have to survive that many times. A screwed M12 plug is built for it, loose wires and tape are not.
+- **Plugging in and out is easy.** Setting up is just plugging in four cables, and packing away is unplugging them. With soldered wires, every box stayed stuck to the cabinet.
+- **No more soldering again and again.** Our soldered joints kept breaking because the cables move. A plug is made to move, so the weak point is gone.
+- **It's made for being moved.** The installation gets set up and packed away again, so the cables have to survive that many times. A screwed M12 plug is built for it, a solder joint is not.
 - **It's built for rough places.** M12 connectors are normally used in factories and on machines, where they get shaken, kicked and splashed. A play area full of children is not that different.
 - **Repairs are quick.** Thanks to the screw terminals and the ferrules, we can change a wire with a screwdriver, without soldering, even on the day itself.
 
