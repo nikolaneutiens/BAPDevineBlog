@@ -45,21 +45,21 @@ Now the counter does what it should. When a child stands up, the next icon light
 
 ## Foot hints
 
-The counter shows who's playing, but not *how* you join. A child sees four sleeping Boxlings and a wooden box on the floor, and that's it. So we added a balloon with two feet that hangs above every sleeping Boxling. When you put one foot on a pedal, that foot lights up in the colour of your Boxling: red for RITS, green for SPRIET, blue for KRABBEL and yellow for PUK. When both feet are on, the Boxling wakes up and the balloon disappears. When you step off, it comes back.
+The counter shows who's playing, but not *how* you join. A child sees four sleeping Boxlings and a wooden box on the floor, and that's it. So we added a balloon with two feet that hangs above every sleeping Boxling. When you put one foot on a pedal, that foot lights up in the colour of your Boxling: red for RITS, green for SPRIET, blue for KRABBEL and yellow for PUK.
+
+I started with RITS only. In my first tests, one test key did nothing and the other lit up both feet at once, because both feet listened to the same input. Once that was fixed, RITS's feet lit up red one by one. But the balloon stayed above his head, even after he woke up and got his check mark.
 
 <video autoplay loop muted playsinline preload="metadata" poster="../../videos/feet-first-poster.jpg" style="width: 100%; border-radius: 14px; margin-block: 1.5rem;">
   <source src="../../videos/feet-first.mp4" type="video/mp4" />
 </video>
 
-I started with RITS only. In my first tests, one test key did nothing and the other lit up both feet at once, because both feet listened to the same input. Once red worked, I added the other three colours, but at first only red kept working. Every Boxling needed its own pair of feet linked to its own pedals.
-
-There was also a timing problem. When a player stepped off, the balloon came back right away, while the Boxling was still playing its animation of going back to sleep. So now the balloon waits a moment, and only comes back when the Boxling is lying down again.
+Then I added the other three colours, but at first only red kept working: every Boxling needed its own pair of feet linked to its own pedals. I also changed what happens when a player is ready. Now the balloon disappears as soon as the Boxling wakes up with both feet on, so only the children who still have to step on see a balloon. Here RITS lights up one red foot and wakes up, and then SPRIET's foot lights up green.
 
 <video autoplay loop muted playsinline preload="metadata" poster="../../videos/feet-delay-poster.jpg" style="width: 100%; border-radius: 14px; margin-block: 1.5rem;">
   <source src="../../videos/feet-delay.mp4" type="video/mp4" />
 </video>
 
-Here are all four together. Every child can see which pedal they're pressing, and the counter at the bottom shows how many players are ready.
+There was also a timing problem. When a player stepped off, the balloon came back right away, while the Boxling was still playing its animation of going back to sleep. So now the balloon waits a moment, and only comes back when the Boxling is lying down again. Here are all four together: they wake up one by one, and when they step off and fall asleep again, their balloons come back.
 
 <video autoplay loop muted playsinline preload="metadata" poster="../../videos/feet-all-poster.jpg" style="width: 100%; border-radius: 14px; margin-block: 1.5rem;">
   <source src="../../videos/feet-all.mp4" type="video/mp4" />
