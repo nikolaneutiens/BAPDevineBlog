@@ -6,7 +6,7 @@ author: lomme
 cover: ./images/cabinet/cover.jpg
 coverAlt: A 3D model of a small wooden cabinet with an open lid, a Mac mini and an Arduino inside, and four black cables plugged into red, green, blue and orange sockets at the front
 tags: [Development, Research]
-ai: The 3D model of the cabinet was made with Claude, based on our own plan for what has to go inside. The product photos come from the Amazon pages of the parts we bought.
+ai: The 3D model of the cabinet was made with Claude, based on our own plan for what has to go inside. The product photos come from the Amazon and autosen pages of the parts we bought.
 ---
 
 In the [setup post](../technical-setup/), the cabinet was a big wooden cupboard next to the play area, and the cables ran from foot box to foot box before they went to the cabinet together. Since then we worked out what really has to go inside, and it's a lot less than we thought. So the cabinet became a small box, and the cables changed too.
@@ -50,7 +50,17 @@ Every socket has the colour of its station: red, green, blue and orange, from le
 
 ## The connectors we bought
 
-An M12 connector always comes in two halves: a female part with holes and a male part with pins. One half goes on the cabinet, the other half on the cable of the foot box. We bought both as short pieces of cable with the plug already on it, so we only have to connect the open wires at the other end.
+An M12 connector always comes in two halves: a female part with holes and a male part with pins. Between the cabinet and every foot box runs one long cable of 5 metres, with a plug on both ends. On the cabinet and in the foot box, we put short pieces of cable with the plug already on it, so we only have to connect their open wires to the Arduino or to the pedals. The long cable connects the two.
+
+<div class="shop-item">
+  <img src="../../images/cabinet-cables/m12-extension.jpg" alt="Product photo of the M12/M12 connection cable with a male and a female plug" width="580" height="485" />
+  <div>
+    <p class="name">Connection cable M12/M12, 4-pin, PUR, 5 m (autosen AA210)</p>
+    <p class="spec">5 m, IP67 · € 15.48 excl. VAT · <b>4 cables, one per foot box</b></p>
+    <p>The long cable over the floor. It has a male plug on one end and a female plug on the other, so it fits straight onto the short pieces. The jacket is made of PUR, a tough plastic that can take being stepped on, bent and dragged across the floor.</p>
+    <p><a href="https://autosen.com/nl/Aansluittechniek/Verbindingsleidingen/Standard-Class-verbindingskabel/Verbindingskabel-M12-M12-4-polig-PUR-5-m-IP67-AA210">View at autosen ↗</a></p>
+  </div>
+</div>
 
 <div class="shop-item">
   <img src="../../images/cabinet-cables/m12-female.jpg" alt="Product photo of a female M12 plug with 4 holes and a metal screw ring, on a 22 cm cable with four open wires: yellow, red, white and black" width="900" height="866" />
@@ -98,7 +108,7 @@ The signal wires of each socket go to the screw shield on the Arduino. Screw ter
 | **Unplugging** | Impossible without cutting or desoldering | Unscrew the ring and pull |
 | **Wrong way round** | Possible | Impossible: the plug only fits one way |
 | **Set up** | Thread cables through every box | Match the colour, plug in, screw tight |
-| **A broken cable** | Open several boxes and solder again | Swap one cable, or switch to the spare wire |
+| **A broken cable** | Open several boxes and solder again | Unplug the 5 m cable and plug in another one |
 | **Children tripping** | Wires can pull loose | The screw ring keeps the plug in |
 | **Interference** | Unshielded wires | Shielded cable |
 | **Dust and drinks** | Open contacts | Sealed plug (IP67) |
