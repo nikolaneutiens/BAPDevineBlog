@@ -6,7 +6,7 @@ author: lomme
 cover: ./images/cabinet/cover.jpg
 coverAlt: A 3D model of a small wooden cabinet with an open lid, a Mac mini and an Arduino inside, and four black cables plugged into red, green, blue and orange sockets at the front
 tags: [Development, Research]
-ai: The 3D model of the cabinet was made with Claude, based on our own plan for what has to go inside.
+ai: The 3D model of the cabinet was made with Claude, based on our own plan for what has to go inside. The product photos come from the Amazon pages of the parts we bought.
 ---
 
 In the [setup post](../technical-setup/), the cabinet was a big wooden cupboard next to the play area, and the cables ran from foot box to foot box before they went to the cabinet together. Since then we worked out what really has to go inside, and it's a lot less than we thought. So the cabinet became a small box, and the cables changed too.
@@ -46,7 +46,65 @@ Now every foot box has its own cable that plugs into the front of the cabinet wi
 
 Every socket has the colour of its station: red, green, blue and orange, from left to right. When you set up, you just match the colour of the foot box to the colour on the cabinet.
 
-Inside, the signal wires of each socket go to the screw shield on the Arduino. Screw terminals hold the wires tight without soldering, so we can still change them later. The black ground wires all go into the Wago clamp, and one wire goes from there to the Arduino. That way there aren't eight ground wires fighting for one pin.
+## The connectors we bought
+
+An M12 connector always comes in two halves: a female part with holes and a male part with pins. One half goes on the cabinet, the other half on the cable of the foot box. We bought both as short pieces of cable with the plug already on it, so we only have to connect the open wires at the other end.
+
+<div class="shop-item">
+  <img src="../../images/cabinet-cables/m12-female.jpg" alt="Product photo of a female M12 plug with 4 holes and a metal screw ring, on a 22 cm cable with four open wires: yellow, red, white and black" width="900" height="866" />
+  <div>
+    <p class="name">M12 cable, female, 4-pin, A-coded</p>
+    <p class="spec">22 cm, set of 5 · € 13.80</p>
+    <p>The half with the holes and the metal screw ring. The plug is 47 mm long and has 4 wires: yellow, red, white and black.</p>
+  </div>
+</div>
+
+<div class="shop-item">
+  <img src="../../images/cabinet-cables/m12-male.jpg" alt="Product photo of five male M12 plugs with 4 pins, each on a short black cable with open wires" width="820" height="850" />
+  <div>
+    <p class="name">M12 cable, male, 4-pin, A-coded</p>
+    <p class="spec">22 cm, set of 5 · € 13.80</p>
+    <p>The half with the pins. It pushes into the female half, and the ring screws them together.</p>
+  </div>
+</div>
+
+<div class="shop-item">
+  <img src="../../images/cabinet-cables/ferrules.jpg" alt="A pack of Haupa wire end ferrules, 25 pieces, 1.5 mm² and 8 mm long" width="378" height="566" />
+  <div>
+    <p class="name">Wire end ferrules (Haupa)</p>
+    <p class="spec">1.5 mm², 8 mm · 25 pieces</p>
+    <p>Small metal tubes that you squeeze onto the end of a wire. The wires in these cables are made of many thin copper strands. Without a ferrule, those strands spread out under a screw and slowly come loose.</p>
+  </div>
+</div>
+
+Four wires is exactly what one foot box needs: one wire for the left pedal, one for the right pedal and one for ground. The fourth wire stays free as a spare, so if a wire breaks, we can switch to it without a new cable.
+
+<img src="../../images/cabinet-cables/m12-wires.jpg" alt="Cross-section of the M12 cable: four coloured copper wires, wrapped in aluminium foil and a braided shield, inside a soft black outer jacket" width="984" height="782" style="width: 100%; height: auto; border-radius: 14px; margin-block: 1.5rem;" />
+
+Inside the black jacket, the four wires are wrapped in aluminium foil and a braided shield. That keeps out interference from other cables, like the power cables of the beamer and the speakers, so a pedal press arrives at the Arduino cleanly.
+
+## Inside the cabinet
+
+The signal wires of each socket go to the screw shield on the Arduino. Screw terminals hold the wires tight without soldering, so we can still change them later. With a ferrule on every wire end, the connection stays tight, even when the cabinet gets carried around. The black ground wires all go into the Wago clamp, and one wire goes from there to the Arduino. That way there aren't eight ground wires fighting for one pin.
+
+## Why this is better
+
+| | Before | Now |
+|---|---|---|
+| **Cables** | One chain from box to box | One cable per foot box |
+| **Plugging in** | Loose wires | M12 plug with a screw ring |
+| **Wrong way round** | Possible | Impossible: the plug only fits one way |
+| **Set up** | Thread cables through every box | Match the colour, plug in, screw tight |
+| **A broken cable** | Open several boxes to find it | Swap one cable, or switch to the spare wire |
+| **Children tripping** | Wires can pull loose | The screw ring keeps the plug in |
+| **Interference** | Unshielded wires | Shielded cable |
+| **Dust and drinks** | Open contacts | Sealed plug (IP67) |
+
+- **Every box stands on its own.** A problem in one foot box doesn't affect the other three, and we can test each station separately.
+- **Nothing can go in wrong.** The plugs are A-coded: a small notch makes sure they only fit one way. Together with the colour per station, nobody can mix up the boxes or turn a plug around.
+- **It's made for being moved.** The installation gets set up and packed away again, so the cables have to survive that many times. A screwed M12 plug is built for it, loose wires and tape are not.
+- **It's built for rough places.** M12 connectors are normally used in factories and on machines, where they get shaken, kicked and splashed. A play area full of children is not that different.
+- **Repairs are quick.** Thanks to the screw terminals and the ferrules, we can change a wire with a screwdriver, without soldering, even on the day itself.
 
 ## Safe and cool
 
