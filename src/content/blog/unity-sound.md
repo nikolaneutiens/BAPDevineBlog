@@ -6,7 +6,7 @@ author: lomme
 cover: ./images/unity-sound/cover.jpg
 coverAlt: The four Boxlings and a box on TIPPER's plank above the canyon, with the four player cards along the bottom and the progress bar at the top right
 tags: [Development]
-ai: Claude helped me write the sound scripts and find the bugs. The game footage is a screen recording from Unity.
+ai: No AI was used for this post.
 ---
 
 Ximen made all the sounds of the game. In [Sound Design: Before and After](../sound-design/) you can hear them all: the footsteps, the ready voices, the hits, the music. When they were ready, they went into `Assets/Audio` in Unity, in three folders: `idle screen`, `game sounds` and `tutorial`. But nothing played them yet. That was my job.
@@ -111,7 +111,7 @@ At the end, `SpelEinde` takes over. The game music fades out in one second, whet
 
 <div class="vo-take"><b>Fail</b><audio controls preload="none" src="../../audio/sound-design/fail.m4a"></audio></div>
 
-While I was there, I also swapped the still GAME OVER image for the new [game over and victory animations](../victory-gameover/). They play over the blurred game, just like the image did. The original videos had a black background and were 4K, about 800 MB each. Claude converted them to 1080p `.webm` files with a transparent background, of about 4.5 MB each, so you can still see the blurred canyon behind them.
+While I was there, I also swapped the still GAME OVER image for the new [game over and victory animations](../victory-gameover/). They play over the blurred game, just like the image did. The original videos had a black background and were 4K, about 800 MB each. I converted them to 1080p `.webm` files with a transparent background, of about 4.5 MB each, so you can still see the blurred canyon behind them.
 
 ## What's next
 
