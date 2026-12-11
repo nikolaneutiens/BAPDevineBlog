@@ -11,7 +11,7 @@ const reports = (await getCollection('feedback')).sort((a, b) => b.data.date.val
   title="Feedback"
   description="Insights from our conversations with clients, our coach, peers and experts, and how their feedback shapes our project."
 >
-  <h1>Feedback</h1>
+  <h1 class="banner">Feedback</h1>
   <p class="intro">
     Insights from our conversations with clients, our coach, peers and experts, and how their feedback shapes our
     project.
@@ -68,7 +68,7 @@ const reports = (await getCollection('feedback')).sort((a, b) => b.data.date.val
     color: inherit;
     background: var(--surface);
     border: 2px solid var(--border);
-    border-radius: 999px;
+    border-radius: var(--radius-pill);
     cursor: pointer;
     transition:
       background-color 150ms,

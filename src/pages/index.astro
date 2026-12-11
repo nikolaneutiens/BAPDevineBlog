@@ -11,7 +11,7 @@ const posts = await getPosts();
 <Base title="BAP Devine Blog" wide>
   <Preloader />
 
-  <h1>Blog</h1>
+  <h1 class="sr-only">BAP Devine Blog</h1>
 
   <PostFilters />
 
@@ -23,8 +23,9 @@ const posts = await getPosts();
 </Base>
 
 <style>
-  h1 {
-    margin: 0 0 1.5rem;
+  /* The title is only for screen readers, so the filters get the space above them. */
+  :global(#post-filters) {
+    margin-top: 1.75rem;
   }
 
   .posts {

@@ -7,7 +7,7 @@ const team = TEAM.map(({ id, name, color }) => ({ id, name, color }));
 ---
 
 <Base title="Calendar" description="Our planning for the BAP project: what we work on each day, per track.">
-  <h1>Calendar</h1>
+  <h1 class="banner">Calendar</h1>
   <p class="intro">
     Our planning: what we work on each day, split into design, UX and development. Tasks update live for everyone.
   </p>
@@ -480,7 +480,7 @@ const team = TEAM.map(({ id, name, color }) => ({ id, name, color }));
     font-weight: 700;
     background: var(--surface);
     border: 2px solid var(--border);
-    border-radius: 999px;
+    border-radius: var(--radius-pill);
   }
 
   .dot {
@@ -521,7 +521,7 @@ const team = TEAM.map(({ id, name, color }) => ({ id, name, color }));
     color: var(--ink);
     background: var(--bg);
     border: 2px solid var(--border);
-    border-radius: 10px;
+    border-radius: var(--radius-sm);
   }
 
   :global(.add-form input[name='title']) {
@@ -570,7 +570,7 @@ const team = TEAM.map(({ id, name, color }) => ({ id, name, color }));
     color: var(--ink);
     background: var(--surface);
     border: 2px solid var(--border);
-    border-radius: 999px;
+    border-radius: var(--radius-pill);
     cursor: pointer;
     transition: border-color 200ms, color 200ms;
   }
@@ -691,7 +691,7 @@ const team = TEAM.map(({ id, name, color }) => ({ id, name, color }));
     text-align: center;
     color: var(--tag-text);
     background: var(--tag-color);
-    border-radius: 6px;
+    border-radius: var(--radius-sm);
   }
 
   [data-calendar] :global(.peek-event) {
@@ -789,7 +789,7 @@ const team = TEAM.map(({ id, name, color }) => ({ id, name, color }));
     letter-spacing: 0.06em;
     color: #fff;
     background: var(--accent);
-    border-radius: 999px;
+    border-radius: var(--radius-pill);
   }
 
   [data-calendar] :global(.event) {
@@ -806,7 +806,7 @@ const team = TEAM.map(({ id, name, color }) => ({ id, name, color }));
     font-size: 0.85rem;
     font-variant-numeric: tabular-nums;
     background: var(--hover);
-    border-radius: 6px;
+    border-radius: var(--radius-sm);
   }
 
   [data-calendar] :global(.tracks) {
@@ -895,7 +895,7 @@ const team = TEAM.map(({ id, name, color }) => ({ id, name, color }));
     font-weight: 800;
     color: var(--tag-text);
     background: var(--c);
-    border-radius: 999px;
+    border-radius: var(--radius-pill);
   }
 
   /* A person you can switch on or off for a task (button) or in the add form (checkbox). */
@@ -911,7 +911,7 @@ const team = TEAM.map(({ id, name, color }) => ({ id, name, color }));
     color: var(--muted);
     background: transparent;
     border: 1.5px dashed var(--border);
-    border-radius: 999px;
+    border-radius: var(--radius-pill);
     cursor: pointer;
     user-select: none;
   }
@@ -963,7 +963,7 @@ const team = TEAM.map(({ id, name, color }) => ({ id, name, color }));
     color: var(--ink);
     background: var(--bg);
     border: 0;
-    border-radius: 999px;
+    border-radius: var(--radius-pill);
     cursor: pointer;
   }
 
@@ -986,7 +986,7 @@ const team = TEAM.map(({ id, name, color }) => ({ id, name, color }));
     color: var(--muted);
     background: transparent;
     border: 2px dashed var(--border);
-    border-radius: 999px;
+    border-radius: var(--radius-pill);
     cursor: pointer;
   }
 

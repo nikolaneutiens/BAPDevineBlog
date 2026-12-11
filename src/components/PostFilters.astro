@@ -38,10 +38,13 @@ import { TAGS } from '../lib/tags';
     font-weight: 700;
     background: var(--surface);
     border: 2px solid var(--border);
-    border-radius: 999px;
+    border-radius: var(--radius-pill);
+    box-shadow: var(--shadow-small);
     transition:
       background-color 150ms,
-      border-color 150ms;
+      border-color 150ms,
+      translate 120ms ease,
+      box-shadow 120ms ease;
   }
 
   /* A dot in the tag's own colour. */
@@ -53,10 +56,13 @@ import { TAGS } from '../lib/tags';
     border-radius: 50%;
   }
 
+  /* A chosen filter is pressed in, like a cardboard button. */
   .tag[aria-pressed='true'] {
     color: var(--tag-text);
     background: var(--tag-color);
-    border-color: var(--tag-color);
+    border-color: var(--tag-border);
+    translate: 0 2px;
+    box-shadow: 0 1px 0 var(--tag-border);
   }
 
   .tag[aria-pressed='true']::before {
